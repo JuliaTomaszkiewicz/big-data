@@ -1,0 +1,19 @@
+0        0        /user/vagrant/flights_project/curated
+26.3 M   26.3 M   /user/vagrant/flights_project/raw
+124.3 M  124.3 M  /user/vagrant/flights_project/staging
+--- RAW ---
+Found 1 items
+-rw-r--r--   1 vagrant supergroup     26.3 M 2026-12-27 18:14 /user/vagrant/flights_project/raw/bts/On_Time_2024_01.zip
+--- STAGING (liczba plikow i pierwsze 10) ---
+Found 134 items
+-rw-r--r--   1 vagrant supergroup    951.7 K 2026-12-27 18:18 /user/vagrant/flights_project/staging/bts/0011868c-c3e7-411c-92b4-48417f7375a8
+-rw-r--r--   1 vagrant supergroup    959.3 K 2026-12-27 18:20 /user/vagrant/flights_project/staging/bts/01a596ff-fbe7-493d-88c1-b471f950177f
+-rw-r--r--   1 vagrant supergroup    953.7 K 2026-12-27 18:19 /user/vagrant/flights_project/staging/bts/01fb1c8b-939c-44c3-b283-efb835d9018a
+-rw-r--r--   1 vagrant supergroup    951.8 K 2026-12-27 18:18 /user/vagrant/flights_project/staging/bts/039418f3-ccc3-4820-9112-69a2d1c20f9c
+-rw-r--r--   1 vagrant supergroup    970.6 K 2026-12-27 18:16 /user/vagrant/flights_project/staging/bts/0859c7d6-f727-4517-bd9f-f500edf2235b
+-rw-r--r--   1 vagrant supergroup    978.2 K 2026-12-27 18:16 /user/vagrant/flights_project/staging/bts/093c834f-4f57-485b-b5e4-b2e2317d5e57
+-rw-r--r--   1 vagrant supergroup    954.6 K 2026-12-27 18:20 /user/vagrant/flights_project/staging/bts/0b62f5a6-a9b0-49f4-9f3a-5ba3e3de0be5
+-rw-r--r--   1 vagrant supergroup    955.8 K 2026-12-27 18:19 /user/vagrant/flights_project/staging/bts/0bb95f31-b1ec-40f9-a34d-107a89dcf6d1
+-rw-r--r--   1 vagrant supergroup    944.9 K 2026-12-27 18:18 /user/vagrant/flights_project/staging/bts/0d93609c-12ce-4f4a-886c-6827e441119a
+-rw-r--r--   1 vagrant supergroup    944.3 K 2026-12-27 18:18 /user/vagrant/flights_project/staging/bts/129ae06c-9439-4bec-a0c7-b27f797acc01
+-rw-r--r--   1 vagrant supergroup    954.7 K 2026-12-27 18:18 /user/vagrant/flights_project/staging/bts/167731a4-6384-4741-bb91-df94cec5d19a
