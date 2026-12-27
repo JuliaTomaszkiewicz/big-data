@@ -1,0 +1,9 @@
+*.zip
+*.csv
+*.parquet
+*.log
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+id_rsa*
+*.pem
