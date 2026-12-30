@@ -8,28 +8,27 @@ SLF4J: Found binding in [jar:file:/opt/bigdata/apache-hive-4.1.0-bin/lib/log4j-s
 SLF4J: Found binding in [jar:file:/opt/bigdata/hadoop-3.4.1/share/hadoop/common/lib/slf4j-reload4j-1.7.36.jar!/org/slf4j/impl/StaticLoggerBinder.class]
 SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
 SLF4J: Actual binding is of type [org.apache.logging.slf4j.Log4jLoggerFactory]
-2026-12-30T13:46:28.624946591Z main WARN The use of package scanning to locate Log4j plugins is deprecated.
+2026-12-30T15:10:12.876440497Z main WARN The use of package scanning to locate Log4j plugins is deprecated.
 Please remove the `packages` attribute from your configuration file.
 See https://logging.apache.org/log4j/2.x/faq.html#package-scanning for details.
-2026-12-30T13:46:28.774051488Z main INFO Starting configuration org.apache.logging.log4j.core.config.properties.PropertiesConfiguration@1f53a5dc...
-2026-12-30T13:46:28.774354378Z main INFO Start watching for changes to jar:file:/opt/bigdata/apache-hive-4.1.0-bin/lib/hive-beeline-4.1.0.jar!/beeline-log4j2.properties every 0 seconds
-2026-12-30T13:46:28.774690004Z main INFO Configuration org.apache.logging.log4j.core.config.properties.PropertiesConfiguration@1f53a5dc started.
-2026-12-30T13:46:28.778055842Z main INFO Stopping configuration org.apache.logging.log4j.core.config.DefaultConfiguration@614ca7df...
-2026-12-30T13:46:28.778647144Z main INFO Configuration org.apache.logging.log4j.core.config.DefaultConfiguration@614ca7df stopped.
+2026-12-30T15:10:13.028137386Z main INFO Starting configuration org.apache.logging.log4j.core.config.properties.PropertiesConfiguration@1f53a5dc...
+2026-12-30T15:10:13.028440329Z main INFO Start watching for changes to jar:file:/opt/bigdata/apache-hive-4.1.0-bin/lib/hive-beeline-4.1.0.jar!/beeline-log4j2.properties every 0 seconds
+2026-12-30T15:10:13.028720800Z main INFO Configuration org.apache.logging.log4j.core.config.properties.PropertiesConfiguration@1f53a5dc started.
+2026-12-30T15:10:13.032252095Z main INFO Stopping configuration org.apache.logging.log4j.core.config.DefaultConfiguration@614ca7df...
+2026-12-30T15:10:13.032943025Z main INFO Configuration org.apache.logging.log4j.core.config.DefaultConfiguration@614ca7df stopped.
 Connecting to jdbc:hive2://localhost:10000/
 Connected to: Apache Hive (version 4.1.0)
 Driver: Hive JDBC (version 4.1.0)
 Transaction isolation: TRANSACTION_REPEATABLE_READ
 0: jdbc:hive2://localhost:10000/> CREATE DATABASE IF NOT EXISTS bigdata;
-INFO  : Compiling command(queryId=vagrant_20261230134630_35f4a20b-43ad-4687-a695-f648ce1c18c5): CREATE DATABASE IF NOT EXISTS bigdata
+INFO  : Compiling command(queryId=vagrant_20261230151014_2257e0b3-a1a5-4f45-b063-ebba9b2f9042): CREATE DATABASE IF NOT EXISTS bigdata
 INFO  : Semantic Analysis Completed (retrial = false)
 INFO  : Created Hive schema: Schema(fieldSchemas:null, properties:null)
-INFO  : Completed compiling command(queryId=vagrant_20261230134630_35f4a20b-43ad-4687-a695-f648ce1c18c5); Time taken: 1.829 seconds
+INFO  : Completed compiling command(queryId=vagrant_20261230151014_2257e0b3-a1a5-4f45-b063-ebba9b2f9042); Time taken: 0.021 seconds
 INFO  : Concurrency mode is disabled, not creating a lock manager
-INFO  : Executing command(queryId=vagrant_20261230134630_35f4a20b-43ad-4687-a695-f648ce1c18c5): CREATE DATABASE IF NOT EXISTS bigdata
-INFO  : Starting task [Stage-0:DDL] in serial mode
-INFO  : Completed executing command(queryId=vagrant_20261230134630_35f4a20b-43ad-4687-a695-f648ce1c18c5); Time taken: 1.084 seconds
-No rows affected (3.331 seconds)
+INFO  : Executing command(queryId=vagrant_20261230151014_2257e0b3-a1a5-4f45-b063-ebba9b2f9042): CREATE DATABASE IF NOT EXISTS bigdata
+INFO  : Completed executing command(queryId=vagrant_20261230151014_2257e0b3-a1a5-4f45-b063-ebba9b2f9042); Time taken: 0.0 seconds
+No rows affected (0.107 seconds)
 0: jdbc:hive2://localhost:10000/> 
 0: jdbc:hive2://localhost:10000/> CREATE EXTERNAL TABLE IF NOT EXISTS bigdata.flights (
 . . . . . . . . . . . . . . . . >     FlightDate STRING,
@@ -47,7 +46,7 @@ No rows affected (3.331 seconds)
 . . . . . . . . . . . . . . . . > PARTITIONED BY (year INT, month INT)
 . . . . . . . . . . . . . . . . > STORED AS PARQUET
 . . . . . . . . . . . . . . . . > LOCATION '/user/vagrant/flights_project/curated/flights';
-INFO  : Compiling command(queryId=vagrant_20261230134634_61667e1b-23c5-48e3-a881-11e1ff6c1664): CREATE EXTERNAL TABLE IF NOT EXISTS bigdata.flights (
+INFO  : Compiling command(queryId=vagrant_20261230151014_e7c13c59-88d3-44be-9579-eda347765252): CREATE EXTERNAL TABLE IF NOT EXISTS bigdata.flights (
 FlightDate STRING,
 Reporting_Airline STRING,
 Origin STRING,
@@ -65,9 +64,9 @@ STORED AS PARQUET
 LOCATION '/user/vagrant/flights_project/curated/flights'
 INFO  : Semantic Analysis Completed (retrial = false)
 INFO  : Created Hive schema: Schema(fieldSchemas:null, properties:null)
-INFO  : Completed compiling command(queryId=vagrant_20261230134634_61667e1b-23c5-48e3-a881-11e1ff6c1664); Time taken: 0.178 seconds
+INFO  : Completed compiling command(queryId=vagrant_20261230151014_e7c13c59-88d3-44be-9579-eda347765252); Time taken: 0.048 seconds
 INFO  : Concurrency mode is disabled, not creating a lock manager
-INFO  : Executing command(queryId=vagrant_20261230134634_61667e1b-23c5-48e3-a881-11e1ff6c1664): CREATE EXTERNAL TABLE IF NOT EXISTS bigdata.flights (
+INFO  : Executing command(queryId=vagrant_20261230151014_e7c13c59-88d3-44be-9579-eda347765252): CREATE EXTERNAL TABLE IF NOT EXISTS bigdata.flights (
 FlightDate STRING,
 Reporting_Airline STRING,
 Origin STRING,
@@ -83,93 +82,51 @@ Distance DOUBLE
 PARTITIONED BY (year INT, month INT)
 STORED AS PARQUET
 LOCATION '/user/vagrant/flights_project/curated/flights'
-INFO  : Starting task [Stage-0:DDL] in serial mode
-INFO  : Completed executing command(queryId=vagrant_20261230134634_61667e1b-23c5-48e3-a881-11e1ff6c1664); Time taken: 0.507 seconds
-No rows affected (0.715 seconds)
+INFO  : Completed executing command(queryId=vagrant_20261230151014_e7c13c59-88d3-44be-9579-eda347765252); Time taken: 0.0 seconds
+No rows affected (0.065 seconds)
 0: jdbc:hive2://localhost:10000/> 
 0: jdbc:hive2://localhost:10000/> MSCK REPAIR TABLE bigdata.flights;
-INFO  : Compiling command(queryId=vagrant_20261230134635_c1b13881-4de3-4cb2-ac30-48f19c54fc8e): MSCK REPAIR TABLE bigdata.flights
+INFO  : Compiling command(queryId=vagrant_20261230151014_efc1928b-8590-44d6-83e3-f2d125647387): MSCK REPAIR TABLE bigdata.flights
 INFO  : Semantic Analysis Completed (retrial = false)
 INFO  : Created Hive schema: Schema(fieldSchemas:null, properties:null)
-INFO  : Completed compiling command(queryId=vagrant_20261230134635_c1b13881-4de3-4cb2-ac30-48f19c54fc8e); Time taken: 0.191 seconds
+INFO  : Completed compiling command(queryId=vagrant_20261230151014_efc1928b-8590-44d6-83e3-f2d125647387); Time taken: 0.029 seconds
 INFO  : Concurrency mode is disabled, not creating a lock manager
-INFO  : Executing command(queryId=vagrant_20261230134635_c1b13881-4de3-4cb2-ac30-48f19c54fc8e): MSCK REPAIR TABLE bigdata.flights
+INFO  : Executing command(queryId=vagrant_20261230151014_efc1928b-8590-44d6-83e3-f2d125647387): MSCK REPAIR TABLE bigdata.flights
 INFO  : Starting task [Stage-0:DDL] in serial mode
-INFO  : Completed executing command(queryId=vagrant_20261230134635_c1b13881-4de3-4cb2-ac30-48f19c54fc8e); Time taken: 0.458 seconds
-No rows affected (0.672 seconds)
+INFO  : Completed executing command(queryId=vagrant_20261230151014_efc1928b-8590-44d6-83e3-f2d125647387); Time taken: 0.234 seconds
+No rows affected (0.278 seconds)
 0: jdbc:hive2://localhost:10000/> 
 0: jdbc:hive2://localhost:10000/> SHOW PARTITIONS bigdata.flights;
-INFO  : Compiling command(queryId=vagrant_20261230134635_bcaa9c31-259c-46cb-9970-0080aab65754): SHOW PARTITIONS bigdata.flights
+INFO  : Compiling command(queryId=vagrant_20261230151015_abb8f0bb-d72e-4647-8a3b-ce5d09f12410): SHOW PARTITIONS bigdata.flights
 INFO  : Semantic Analysis Completed (retrial = false)
 INFO  : Created Hive schema: Schema(fieldSchemas:[FieldSchema(name:partition, type:string, comment:from deserializer)], properties:null)
-INFO  : Completed compiling command(queryId=vagrant_20261230134635_bcaa9c31-259c-46cb-9970-0080aab65754); Time taken: 0.195 seconds
+INFO  : Completed compiling command(queryId=vagrant_20261230151015_abb8f0bb-d72e-4647-8a3b-ce5d09f12410); Time taken: 0.05 seconds
 INFO  : Concurrency mode is disabled, not creating a lock manager
-INFO  : Executing command(queryId=vagrant_20261230134635_bcaa9c31-259c-46cb-9970-0080aab65754): SHOW PARTITIONS bigdata.flights
+INFO  : Executing command(queryId=vagrant_20261230151015_abb8f0bb-d72e-4647-8a3b-ce5d09f12410): SHOW PARTITIONS bigdata.flights
 INFO  : Starting task [Stage-0:DDL] in serial mode
-INFO  : Completed executing command(queryId=vagrant_20261230134635_bcaa9c31-259c-46cb-9970-0080aab65754); Time taken: 0.045 seconds
+INFO  : Completed executing command(queryId=vagrant_20261230151015_abb8f0bb-d72e-4647-8a3b-ce5d09f12410); Time taken: 0.027 seconds
 +--------------------+
 |     partition      |
 +--------------------+
 | year=2024/month=1  |
 +--------------------+
-1 row selected (0.515 seconds)
+1 row selected (0.142 seconds)
 0: jdbc:hive2://localhost:10000/> SELECT COUNT(*) AS total_flights FROM bigdata.flights;
-INFO  : Compiling command(queryId=vagrant_20261230134636_302957a0-6883-4b83-9efd-f81a628ede6f): SELECT COUNT(*) AS total_flights FROM bigdata.flights
+INFO  : Compiling command(queryId=vagrant_20261230151015_21f172de-fb49-4c6a-9c2a-d64a8fa7d04e): SELECT COUNT(*) AS total_flights FROM bigdata.flights
 INFO  : Semantic Analysis Completed (retrial = false)
 INFO  : Created Hive schema: Schema(fieldSchemas:[FieldSchema(name:total_flights, type:bigint, comment:null)], properties:null)
-INFO  : Completed compiling command(queryId=vagrant_20261230134636_302957a0-6883-4b83-9efd-f81a628ede6f); Time taken: 3.158 seconds
+INFO  : Completed compiling command(queryId=vagrant_20261230151015_21f172de-fb49-4c6a-9c2a-d64a8fa7d04e); Time taken: 0.237 seconds
 INFO  : Concurrency mode is disabled, not creating a lock manager
-INFO  : Executing command(queryId=vagrant_20261230134636_302957a0-6883-4b83-9efd-f81a628ede6f): SELECT COUNT(*) AS total_flights FROM bigdata.flights
-INFO  : Query ID = vagrant_20261230134636_302957a0-6883-4b83-9efd-f81a628ede6f
+INFO  : Executing command(queryId=vagrant_20261230151015_21f172de-fb49-4c6a-9c2a-d64a8fa7d04e): SELECT COUNT(*) AS total_flights FROM bigdata.flights
+INFO  : Query ID = vagrant_20261230151015_21f172de-fb49-4c6a-9c2a-d64a8fa7d04e
 INFO  : Total jobs = 1
 INFO  : Launching Job 1 out of 1
 INFO  : Starting task [Stage-1:MAPRED] in serial mode
-INFO  : Subscribed to counters: [] for queryId: vagrant_20261230134636_302957a0-6883-4b83-9efd-f81a628ede6f
+INFO  : Subscribed to counters: [] for queryId: vagrant_20261230151015_21f172de-fb49-4c6a-9c2a-d64a8fa7d04e
 INFO  : Tez session hasn't been created yet. Opening session
 INFO  : Dag name: SELECT COUNT(*) AS to......M bigdata.flights (Stage-1)
-INFO  : HS2 Host: [node], Query ID: [vagrant_20261230134636_302957a0-6883-4b83-9efd-f81a628ede6f], Dag ID: [dag_1798638120601_0001_1], DAG App ID: [application_1798638120601_0001], DAG App address: [node]
-INFO  : Status: Running (Executing on YARN cluster with App id application_1798638120601_0001)
-
-INFO  : Completed executing command(queryId=vagrant_20261230134636_302957a0-6883-4b83-9efd-f81a628ede6f); Time taken: 27.568 seconds
-[2K----------------------------------------------------------------------------------------------
-[2K[36;1m        VERTICES      MODE        STATUS  TOTAL  COMPLETED  RUNNING  PENDING  FAILED  KILLED  
-[22;0m[2K----------------------------------------------------------------------------------------------
-[2KMap 1 .......... container     SUCCEEDED      1          1        0        0       0       0  
-Reducer 2 ...... container     SUCCEEDED      1          1        0        0       0       0  
-[2K----------------------------------------------------------------------------------------------
-[2K[31;1mVERTICES: 02/02  [==========================>>] 100%  ELAPSED TIME: 8.17 s     
-[22;0m[2K----------------------------------------------------------------------------------------------
-+----------------+
-| total_flights  |
-+----------------+
-| 547271         |
-+----------------+
-1 row selected (30.899 seconds)
-0: jdbc:hive2://localhost:10000/> SELECT year, month, COUNT(*) AS cnt
-. . . . . . . . . . . . . . . . > FROM bigdata.flights
-. . . . . . . . . . . . . . . . > WHERE year = 2024 AND month = 1
-. . . . . . . . . . . . . . . . > GROUP BY year, month;
-INFO  : Compiling command(queryId=vagrant_20261230134707_367d5709-d5f4-4b4a-88dc-8af0901afc62): SELECT year, month, COUNT(*) AS cnt
-FROM bigdata.flights
-WHERE year = 2024 AND month = 1
-GROUP BY year, month
-INFO  : Semantic Analysis Completed (retrial = false)
-INFO  : Created Hive schema: Schema(fieldSchemas:[FieldSchema(name:year, type:int, comment:null), FieldSchema(name:month, type:int, comment:null), FieldSchema(name:cnt, type:bigint, comment:null)], properties:null)
-INFO  : Completed compiling command(queryId=vagrant_20261230134707_367d5709-d5f4-4b4a-88dc-8af0901afc62); Time taken: 0.951 seconds
-INFO  : Concurrency mode is disabled, not creating a lock manager
-INFO  : Executing command(queryId=vagrant_20261230134707_367d5709-d5f4-4b4a-88dc-8af0901afc62): SELECT year, month, COUNT(*) AS cnt
-FROM bigdata.flights
-WHERE year = 2024 AND month = 1
-GROUP BY year, month
-INFO  : Query ID = vagrant_20261230134707_367d5709-d5f4-4b4a-88dc-8af0901afc62
-INFO  : Total jobs = 1
-INFO  : Launching Job 1 out of 1
-INFO  : Starting task [Stage-1:MAPRED] in serial mode
-INFO  : Subscribed to counters: [] for queryId: vagrant_20261230134707_367d5709-d5f4-4b4a-88dc-8af0901afc62
-INFO  : Session is already open
-INFO  : Dag name: SELECT year, month, C......UP BY year, month (Stage-1)
-INFO  : HS2 Host: [node], Query ID: [vagrant_20261230134707_367d5709-d5f4-4b4a-88dc-8af0901afc62], Dag ID: [dag_1798638120601_0001_2], DAG App ID: [application_1798638120601_0001], DAG App address: [node]
-INFO  : Status: Running (Executing on YARN cluster with App id application_1798638120601_0001)
+INFO  : HS2 Host: [node], Query ID: [vagrant_20261230151015_21f172de-fb49-4c6a-9c2a-d64a8fa7d04e], Dag ID: [dag_1798638120601_0002_1], DAG App ID: [application_1798638120601_0002], DAG App address: [node]
+INFO  : Status: Running (Executing on YARN cluster with App id application_1798638120601_0002)
 
 [2K----------------------------------------------------------------------------------------------
 [2K[36;1m        VERTICES      MODE        STATUS  TOTAL  COMPLETED  RUNNING  PENDING  FAILED  KILLED  
@@ -177,7 +134,15 @@ INFO  : Status: Running (Executing on YARN cluster with App id application_17986
 [2KMap 1            container       RUNNING      1          0        1        0       0       0  
 Reducer 2        container        INITED      1          0        0        1       0       0  
 [2K----------------------------------------------------------------------------------------------
-[2K[31;1mVERTICES: 00/02  [>>--------------------------] 0%    ELAPSED TIME: 0.63 s     
+[2K[31;1mVERTICES: 00/02  [>>--------------------------] 0%    ELAPSED TIME: 6.70 s     
+[22;0m[2K----------------------------------------------------------------------------------------------
+[8A[2K----------------------------------------------------------------------------------------------
+[2K[36;1m        VERTICES      MODE        STATUS  TOTAL  COMPLETED  RUNNING  PENDING  FAILED  KILLED  
+[22;0m[2K----------------------------------------------------------------------------------------------
+[2KMap 1            container       RUNNING      1          0        1        0       0       0  
+Reducer 2        container        INITED      1          0        0        1       0       0  
+[2K----------------------------------------------------------------------------------------------
+[2K[31;1mVERTICES: 00/02  [>>--------------------------] 0%    ELAPSED TIME: 7.71 s     
 [22;0m[2K----------------------------------------------------------------------------------------------
 [8A[2K----------------------------------------------------------------------------------------------
 [2K[36;1m        VERTICES      MODE        STATUS  TOTAL  COMPLETED  RUNNING  PENDING  FAILED  KILLED  
@@ -185,14 +150,55 @@ Reducer 2        container        INITED      1          0        0        1    
 [2KMap 1 .......... container     SUCCEEDED      1          1        0        0       0       0  
 Reducer 2 ...... container     SUCCEEDED      1          1        0        0       0       0  
 [2K----------------------------------------------------------------------------------------------
-[2K[31;1mVERTICES: 02/02  [==========================>>] 100%  ELAPSED TIME: 1.00 s     
+[2K[31;1mVERTICES: 02/02  [==========================>>] 100%  ELAPSED TIME: 8.70 s     
 [22;0m[2K----------------------------------------------------------------------------------------------
-INFO  : Completed executing command(queryId=vagrant_20261230134707_367d5709-d5f4-4b4a-88dc-8af0901afc62); Time taken: 1.369 seconds
+INFO  : Completed executing command(queryId=vagrant_20261230151015_21f172de-fb49-4c6a-9c2a-d64a8fa7d04e); Time taken: 19.905 seconds
++----------------+
+| total_flights  |
++----------------+
+| 547271         |
++----------------+
+1 row selected (20.181 seconds)
+0: jdbc:hive2://localhost:10000/> SELECT year, month, COUNT(*) AS cnt
+. . . . . . . . . . . . . . . . > FROM bigdata.flights
+. . . . . . . . . . . . . . . . > WHERE year = 2024 AND month = 1
+. . . . . . . . . . . . . . . . > GROUP BY year, month;
+INFO  : Compiling command(queryId=vagrant_20261230151035_10b9f22c-c893-4bf6-8d79-f2db8c8b9a13): SELECT year, month, COUNT(*) AS cnt
+FROM bigdata.flights
+WHERE year = 2024 AND month = 1
+GROUP BY year, month
+INFO  : Semantic Analysis Completed (retrial = false)
+INFO  : Created Hive schema: Schema(fieldSchemas:[FieldSchema(name:year, type:int, comment:null), FieldSchema(name:month, type:int, comment:null), FieldSchema(name:cnt, type:bigint, comment:null)], properties:null)
+INFO  : Completed compiling command(queryId=vagrant_20261230151035_10b9f22c-c893-4bf6-8d79-f2db8c8b9a13); Time taken: 0.395 seconds
+INFO  : Concurrency mode is disabled, not creating a lock manager
+INFO  : Executing command(queryId=vagrant_20261230151035_10b9f22c-c893-4bf6-8d79-f2db8c8b9a13): SELECT year, month, COUNT(*) AS cnt
+FROM bigdata.flights
+WHERE year = 2024 AND month = 1
+GROUP BY year, month
+INFO  : Query ID = vagrant_20261230151035_10b9f22c-c893-4bf6-8d79-f2db8c8b9a13
+INFO  : Total jobs = 1
+INFO  : Launching Job 1 out of 1
+INFO  : Starting task [Stage-1:MAPRED] in serial mode
+INFO  : Subscribed to counters: [] for queryId: vagrant_20261230151035_10b9f22c-c893-4bf6-8d79-f2db8c8b9a13
+INFO  : Session is already open
+INFO  : Dag name: SELECT year, month, C......UP BY year, month (Stage-1)
+INFO  : HS2 Host: [node], Query ID: [vagrant_20261230151035_10b9f22c-c893-4bf6-8d79-f2db8c8b9a13], Dag ID: [dag_1798638120601_0002_2], DAG App ID: [application_1798638120601_0002], DAG App address: [node]
+INFO  : Status: Running (Executing on YARN cluster with App id application_1798638120601_0002)
+
+[2K----------------------------------------------------------------------------------------------
+[2K[36;1m        VERTICES      MODE        STATUS  TOTAL  COMPLETED  RUNNING  PENDING  FAILED  KILLED  
+[22;0m[2K----------------------------------------------------------------------------------------------
+[2KMap 1 .......... container     SUCCEEDED      1          1        0        0       0       0  
+Reducer 2 ...... container     SUCCEEDED      1          1        0        0       0       0  
+[2K----------------------------------------------------------------------------------------------
+[2K[31;1mVERTICES: 02/02  [==========================>>] 100%  ELAPSED TIME: 1.12 s     
+[22;0m[2K----------------------------------------------------------------------------------------------
+INFO  : Completed executing command(queryId=vagrant_20261230151035_10b9f22c-c893-4bf6-8d79-f2db8c8b9a13); Time taken: 1.367 seconds
 +-------+--------+---------+
 | year  | month  |   cnt   |
 +-------+--------+---------+
 | 2024  | 1      | 547271  |
 +-------+--------+---------+
-1 row selected (2.358 seconds)
+1 row selected (1.806 seconds)
 0: jdbc:hive2://localhost:10000/> 
 0: jdbc:hive2://localhost:10000/> Closing: 0: jdbc:hive2://localhost:10000/
