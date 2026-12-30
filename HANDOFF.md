@@ -5,6 +5,8 @@
 
 ---
 
+> **Praca na osobnej, czystej VM:** Jeśli pracujesz na własnej maszynie wirtualnej (zamiast wspólnej VM Osoby 1), wykonaj najpierw pełną procedurę odtworzenia etapu BTS z sekcji *„Odtworzenie etapu BTS (Osoba 1) od zera na czystej VM”* w `README.md`, a następnie przejdź do weryfikacji z sekcji 2 poniżej.
+
 ## 1. Zweryfikowany stan usług i zasobów na VM
 Wszystkie usługi z `bigdata-status` są dostępne (`docs/environment.md`). Po restarcie VM uruchom je poleceniem:
 
