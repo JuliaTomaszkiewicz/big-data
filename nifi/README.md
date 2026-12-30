@@ -4,7 +4,7 @@ Eksport definicji przepływu: `nifi/BTS_Flights_Pipeline.json` (Apache NiFi 1.28
 
 ## Schemat przepływu
 
-~~text
+```text
                         +--(success)--> [PutHDFS: Save Raw ZIP]
                         |
 [GetFile: Read BTS ZIP] +--(success)--> [UnpackContent: Unpack ZIP]
@@ -24,7 +24,7 @@ Eksport definicji przepływu: `nifi/BTS_Flights_Pipeline.json` (Apache NiFi 1.28
                                       | (success)
                                       v
                          [PutHDFS: Save Staging to HDFS]
-~~
+```
 
 Relacje `failure` (oraz `parse.failure` w `ConsumeKafkaRecord_2_6`) kierują błędne FlowFile do `PutFile: Save Invalid Records`.
 
@@ -48,23 +48,27 @@ Relacje `failure` (oraz `parse.failure` w `ConsumeKafkaRecord_2_6`) kierują bł
 - **`JsonTreeReader`**: domyślna konfiguracja (włączony)
 
 ## Zapytania SQL w `QueryRecord` (`Validate & Select BTS`)
-- **`valid`**:
-~~sql
+
+**`valid`:**
+
+```sql
 SELECT FlightDate, "Year", "Month", Reporting_Airline, Origin, Dest, DepDelay, ArrDelay, DepDel15, ArrDel15, Cancelled, Diverted, Distance
 FROM FLOWFILE
 WHERE FlightDate IS NOT NULL AND FlightDate <> ''
   AND Origin IS NOT NULL AND Origin <> ''
   AND Dest IS NOT NULL AND Dest <> ''
   AND Reporting_Airline IS NOT NULL AND Reporting_Airline <> ''
-~~
-- **`invalid`**:
-~~sql
+```
+
+**`invalid`:**
+
+```sql
 SELECT FlightDate, "Year", "Month", Reporting_Airline, Origin, Dest, DepDelay, ArrDelay, DepDel15, ArrDel15, Cancelled, Diverted, Distance
 FROM FLOWFILE
 WHERE FlightDate IS NULL OR FlightDate = ''
    OR Origin IS NULL OR Origin = ''
    OR Dest IS NULL OR Dest = ''
    OR Reporting_Airline IS NULL OR Reporting_Airline = ''
-~~
+```
 
 > **Uwagi praktyczne (BTS + NiFi 1.28):** kolumny `"Year"` i `"Month"` wymagają podwójnych cudzysłowów (słowa kluczowe Apache Calcite), a ze względu na dodatkowy przecinek na końcu wierszy w CSV z BTS w obu zapytaniach kolumny są wymienione jawnie (zamiast `SELECT *`).

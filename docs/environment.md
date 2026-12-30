@@ -9,5 +9,3 @@
 - **Apache Kafka:** 2.13-3.9.2 (`localhost:9092`, `/usr/local/kafka/bin/kafka-topics.sh`)
 - **Apache NiFi:** 1.28.0 (`http://localhost:9443/nifi/`, `/opt/bigdata/nifi-1.28.0`)
 - **Apache HBase:** `:2181`, `:16000`, `:16010` (`/usr/local/hbase/bin/hbase`)
-
-Wszystkie usługi z `bigdata-status` są uruchomione (UP).

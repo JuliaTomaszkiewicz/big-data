@@ -8,10 +8,10 @@
 ## 1. Zweryfikowany stan usług i zasobów na VM
 Wszystkie usługi z `bigdata-status` są dostępne (`docs/environment.md`). Po restarcie VM uruchom je poleceniem:
 
-~~bash
+```bash
 sudo bigdata-start
 bigdata-status
-~~
+```
 
 ### Zasoby przygotowane przez Osobę 1
 - **Repozytorium na VM:** `~/bigdata-flight-delays` (na starcie wykonaj `git pull origin main`).
@@ -36,23 +36,23 @@ bigdata-status
 ## 2. Przetestowane sposoby odczytu danych `flights` (punkt wejścia dla Osoby 2)
 
 ### W Hive (`beeline`)
-~~bash
+```bash
 cd ~/bigdata-flight-delays
 beeline -u jdbc:hive2://localhost:10000/ -n vagrant -f hive/sample_queries.sql
-~~
+```
 
 ### W PySpark (`spark-submit`)
 Przetestowany odczyt bezpośrednio z warstwy curated Parquet (zachowuje kolumny partycji `year` i `month`):
 
-~~python
+```python
 flights = spark.read.parquet("/user/vagrant/flights_project/curated/flights")
-~~
+```
 
 Przetestowany sposób uruchamiania skryptów Sparka na tej VM:
 
-~~bash
+```bash
 spark-submit --master local[2] --driver-memory 2g spark/basic_metrics.py
-~~
+```
 
 ---
 
