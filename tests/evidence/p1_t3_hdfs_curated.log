@@ -1,0 +1,11 @@
+2.7 M    2.7 M    /user/vagrant/flights_project/curated
+26.3 M   26.3 M   /user/vagrant/flights_project/raw
+124.3 M  124.3 M  /user/vagrant/flights_project/staging
+--- CURATED FLIGHTS ---
+-rw-r--r--   1 vagrant supergroup          0 2026-12-30 13:46 /user/vagrant/flights_project/curated/flights/_SUCCESS
+drwxr-xr-x   - vagrant supergroup          0 2026-12-30 13:46 /user/vagrant/flights_project/curated/flights/year=2024
+drwxr-xr-x   - vagrant supergroup          0 2026-12-30 13:46 /user/vagrant/flights_project/curated/flights/year=2024/month=1
+-rw-r--r--   1 vagrant supergroup    431.6 K 2026-12-30 13:46 /user/vagrant/flights_project/curated/flights/year=2024/month=1/part-00000-d7655cda-4393-414a-8563-9df799d94cf1.c000.snappy.parquet
+-rw-r--r--   1 vagrant supergroup      1.1 M 2026-12-30 13:46 /user/vagrant/flights_project/curated/flights/year=2024/month=1/part-00001-d7655cda-4393-414a-8563-9df799d94cf1.c000.snappy.parquet
+-rw-r--r--   1 vagrant supergroup    604.5 K 2026-12-30 13:46 /user/vagrant/flights_project/curated/flights/year=2024/month=1/part-00002-d7655cda-4393-414a-8563-9df799d94cf1.c000.snappy.parquet
+-rw-r--r--   1 vagrant supergroup    617.3 K 2026-12-30 13:46 /user/vagrant/flights_project/curated/flights/year=2024/month=1/part-00003-d7655cda-4393-414a-8563-9df799d94cf1.c000.snappy.parquet
