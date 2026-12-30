@@ -1,0 +1,60 @@
+26/12/30 13:45:30 WARN Utils: Your hostname, node resolves to a loopback address: 127.0.1.1; using 192.168.137.151 instead (on interface ens3)
+26/12/30 13:45:30 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/12/30 13:45:32 INFO SparkContext: Running Spark version 3.5.6
+26/12/30 13:45:32 INFO SparkContext: OS info Linux, 6.8.0-155-generic, amd64
+26/12/30 13:45:32 INFO SparkContext: Java version 17.0.21.1
+26/12/30 13:45:32 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/30 13:45:32 INFO ResourceUtils: ==============================================================
+26/12/30 13:45:32 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/30 13:45:32 INFO ResourceUtils: ==============================================================
+26/12/30 13:45:32 INFO SparkContext: Submitted application: prepare_flights_parquet
+26/12/30 13:45:32 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/30 13:45:32 INFO ResourceProfile: Limiting resource is cpu
+26/12/30 13:45:32 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/30 13:45:32 INFO SecurityManager: Changing view acls to: vagrant
+26/12/30 13:45:32 INFO SecurityManager: Changing modify acls to: vagrant
+26/12/30 13:45:32 INFO SecurityManager: Changing view acls groups to: 
+26/12/30 13:45:32 INFO SecurityManager: Changing modify acls groups to: 
+26/12/30 13:45:32 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: vagrant; groups with view permissions: EMPTY; users with modify permissions: vagrant; groups with modify permissions: EMPTY
+26/12/30 13:45:33 INFO Utils: Successfully started service 'sparkDriver' on port 33081.
+26/12/30 13:45:33 INFO SparkEnv: Registering MapOutputTracker
+26/12/30 13:45:33 INFO SparkEnv: Registering BlockManagerMaster
+26/12/30 13:45:33 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/30 13:45:33 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/30 13:45:33 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/30 13:45:33 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-ed8257ee-4e5a-4be4-93ac-d85031cb10d4
+26/12/30 13:45:33 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+26/12/30 13:45:33 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/30 13:45:33 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/30 13:45:33 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/30 13:45:33 INFO Executor: Starting executor ID driver on host vl01.mini.pw.edu.pl
+26/12/30 13:45:33 INFO Executor: OS info Linux, 6.8.0-155-generic, amd64
+26/12/30 13:45:33 INFO Executor: Java version 17.0.21.1
+26/12/30 13:45:33 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/30 13:45:33 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@58b0dd55 for default.
+26/12/30 13:45:34 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 35229.
+26/12/30 13:45:34 INFO NettyBlockTransferService: Server created on vl01.mini.pw.edu.pl:35229
+26/12/30 13:45:34 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/30 13:45:34 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, vl01.mini.pw.edu.pl, 35229, None)
+26/12/30 13:45:34 INFO BlockManagerMasterEndpoint: Registering block manager vl01.mini.pw.edu.pl:35229 with 1048.8 MiB RAM, BlockManagerId(driver, vl01.mini.pw.edu.pl, 35229, None)
+26/12/30 13:45:34 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, vl01.mini.pw.edu.pl, 35229, None)
+26/12/30 13:45:34 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, vl01.mini.pw.edu.pl, 35229, None)
+26/12/30 13:45:34 INFO SingleEventLogFileWriter: Logging events to hdfs://localhost:8020/spark-events/local-1798638333926.inprogress
+Wczytano rekordow ze staging: 547271
+Rekordow po walidacji: 547271 (odrzucono: 0)
+root
+ |-- FlightDate: string (nullable = true)
+ |-- Reporting_Airline: string (nullable = true)
+ |-- Origin: string (nullable = true)
+ |-- Dest: string (nullable = true)
+ |-- DepDelay: double (nullable = true)
+ |-- ArrDelay: double (nullable = true)
+ |-- DepDel15: integer (nullable = true)
+ |-- ArrDel15: integer (nullable = true)
+ |-- Cancelled: integer (nullable = true)
+ |-- Diverted: integer (nullable = true)
+ |-- Distance: double (nullable = true)
+ |-- year: integer (nullable = true)
+ |-- month: integer (nullable = true)
+
+Zapisano Parquet do: /user/vagrant/flights_project/curated/flights
