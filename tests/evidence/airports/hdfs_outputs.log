@@ -1,0 +1,33 @@
+=== OURAIRPORTS JSON ===
+Found 1 items
+-rw-r--r--   1 vagrant supergroup    952.8 K 2027-01-02 14:28 /user/vagrant/flights_project/staging/airports_json/20be6e26-8c46-4059-8e6f-1403597056ef
+=== OURAIRPORTS PARQUET ===
+Found 2 items
+-rw-r--r--   1 vagrant supergroup          0 2027-01-02 14:33 /user/vagrant/flights_project/curated/airports/_SUCCESS
+-rw-r--r--   1 vagrant supergroup    111.0 K 2027-01-02 14:33 /user/vagrant/flights_project/curated/airports/part-00000-b423b0b8-cd0d-4d3e-bdf5-258bfde90f3f-c000.snappy.parquet
+=== FLIGHTS ENRICHED ===
+-rw-r--r--   1 vagrant supergroup          0 2027-01-02 14:44 /user/vagrant/flights_project/curated/flights_enriched/_SUCCESS
+drwxr-xr-x   - vagrant supergroup          0 2027-01-02 14:43 /user/vagrant/flights_project/curated/flights_enriched/year=2024
+drwxr-xr-x   - vagrant supergroup          0 2027-01-02 14:44 /user/vagrant/flights_project/curated/flights_enriched/year=2024/month=1
+-rw-r--r--   1 vagrant supergroup    2483571 2027-01-02 14:43 /user/vagrant/flights_project/curated/flights_enriched/year=2024/month=1/part-00000-d1cc8e63-1cb9-4af0-beaf-198f528db986.c000.snappy.parquet
+-rw-r--r--   1 vagrant supergroup    1549669 2027-01-02 14:44 /user/vagrant/flights_project/curated/flights_enriched/year=2024/month=1/part-00001-d1cc8e63-1cb9-4af0-beaf-198f528db986.c000.snappy.parquet
+=== RANKING STANOW ===
+Found 2 items
+-rw-r--r--   1 vagrant supergroup          0 2027-01-02 14:49 /user/vagrant/flights_project/analytics/state_arrival_delays_2024_01/_SUCCESS
+-rw-r--r--   1 vagrant supergroup      2.5 K 2027-01-02 14:49 /user/vagrant/flights_project/analytics/state_arrival_delays_2024_01/part-00000-69bf3d1c-997f-4003-974e-515f0741e775-c000.snappy.parquet
+=== RANKING LOTNISK ===
+Found 2 items
+-rw-r--r--   1 vagrant supergroup          0 2027-01-02 14:52 /user/vagrant/flights_project/analytics/airport_arrival_delays_2024_01/_SUCCESS
+-rw-r--r--   1 vagrant supergroup      6.2 K 2027-01-02 14:52 /user/vagrant/flights_project/analytics/airport_arrival_delays_2024_01/part-00000-fb5d7807-d39b-4e60-8f0e-e465c47cefa3-c000.snappy.parquet
+=== RANKING TRAS ===
+Found 2 items
+-rw-r--r--   1 vagrant supergroup          0 2027-01-02 14:54 /user/vagrant/flights_project/analytics/route_arrival_delays_2024_01/_SUCCESS
+-rw-r--r--   1 vagrant supergroup     36.3 K 2027-01-02 14:54 /user/vagrant/flights_project/analytics/route_arrival_delays_2024_01/part-00000-e20c0f07-1547-413f-bf8d-4c6dcf37973c-c000.snappy.parquet
+=== STATYSTYKI PRZEWOZNIKOW ===
+Found 2 items
+-rw-r--r--   1 vagrant supergroup          0 2027-01-02 14:56 /user/vagrant/flights_project/analytics/airline_stats_2024_01/_SUCCESS
+-rw-r--r--   1 vagrant supergroup      3.3 K 2027-01-02 14:56 /user/vagrant/flights_project/analytics/airline_stats_2024_01/part-00000-9eed200c-1867-4cbe-8e87-9b8a2aeef5a4-c000.snappy.parquet
+=== AGREGATY HBASE ===
+Found 2 items
+-rw-r--r--   1 vagrant supergroup          0 2027-01-02 15:01 /user/vagrant/flights_project/analytics/airport_monthly_hbase_parquet/_SUCCESS
+-rw-r--r--   1 vagrant supergroup     19.5 K 2027-01-02 15:01 /user/vagrant/flights_project/analytics/airport_monthly_hbase_parquet/part-00000-18c18fc3-c90e-4db0-ae88-6fd59351836c-c000.snappy.parquet
