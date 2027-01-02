@@ -1,0 +1,6 @@
+Wszystkie rekordy: 86682
+Lotniska USA: 32760
+USA z kodem IATA: 2035
+Unikalne kody IATA: 2035
+Liczba powtarzających się kodów: 0
+Przykładowe duplikaty: []
