@@ -1,0 +1,23 @@
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/opt/bigdata/hbase-2.6.7-hadoop3/lib/client-facing-thirdparty/log4j-slf4j-impl-2.25.4.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/opt/bigdata/hadoop-3.4.1/share/hadoop/common/lib/slf4j-reload4j-1.7.36.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.apache.logging.slf4j.Log4jLoggerFactory]
+hbase:001:0> count 'bigdata_airport_monthly'
+325 row(s)
+Took 0.8540 seconds
+=> 325
+hbase:002:0> get 'bigdata_airport_monthly', 'DFW#2024#01'
+COLUMN  CELL
+ meta:airport_name timestamp=2027-01-02T15:03:28.945, value=Dallas Fort Worth International Airport
+ meta:iata_code timestamp=2027-01-02T15:03:28.941, value=DFW
+ meta:state timestamp=2027-01-02T15:03:28.950, value=US-TX
+ stats:avg_arr_delay_min timestamp=2027-01-02T15:03:28.971, value=22.93
+ stats:cancelled_flights timestamp=2027-01-02T15:03:28.958, value=694
+ stats:delayed_15_pct timestamp=2027-01-02T15:03:28.976, value=30.98
+ stats:diverted_flights timestamp=2027-01-02T15:03:28.963, value=44
+ stats:total_flights timestamp=2027-01-02T15:03:28.954, value=23588
+ stats:valid_arrivals timestamp=2027-01-02T15:03:28.967, value=22850
+1 row(s)
+Took 0.0896 seconds
+hbase:003:0>
